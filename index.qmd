@@ -1,9 +1,11 @@
-# Preface {.unnumbered}
+# Presentación {.unnumbered}
 
-This is a Quarto book.
+El presente libro desarrolla una investigación sobre la incidencia del incremento de la tarifa del Impuesto al Valor Agregado (IVA) del 12 % al 15 % en los precios al consumidor en Ecuador durante el período 2023-2025.
 
-To learn more about Quarto books visit <https://quarto.org/docs/books>.
+La investigación parte de la necesidad de analizar cómo las modificaciones tributarias pueden influir en los precios de los bienes y servicios, considerando que el traslado del impuesto hacia los consumidores depende de las condiciones de mercado, la estructura de costos y las decisiones de fijación de precios de las empresas.
 
-```{r}
-1 + 1
-```
+Para examinar esta relación, se plantea una estrategia cuantitativa basada en información desagregada de precios al consumidor y en métodos econométricos que permitan comparar la evolución de productos sujetos al cambio de tarifa con productos que no experimentaron directamente dicha modificación.
+
+El documento se organiza en capítulos que presentan la introducción, la revisión de literatura, los objetivos, el marco teórico, la metodología y las secciones destinadas a resultados, discusión y conclusiones.
+
+La interpretación de los resultados distinguirá entre las variaciones observadas de los precios y el efecto diferencial estimado de la reforma. La atribución causal estará condicionada al cumplimiento de los supuestos de identificación y a la disponibilidad de evidencia empírica suficiente.

@@ -1,5 +1,85 @@
 ---
-title: "marco_teorico"
-format: html
+title: "Marco teórico"
 ---
 
+# 4. Marco teórico
+
+## 4.1. El Impuesto al Valor Agregado
+
+El Impuesto al Valor Agregado es un tributo indirecto que grava el consumo de bienes y servicios. Su aplicación se realiza en las distintas etapas de comercialización y producción, de acuerdo con las disposiciones establecidas en la legislación tributaria de cada país. En términos económicos, constituye un impuesto sobre el consumo cuyo pago se incorpora al precio de los bienes y servicios gravados, conforme al tratamiento tributario correspondiente.
+
+La tarifa del IVA representa el porcentaje aplicado sobre la base imponible para determinar el impuesto generado en una operación. Por tanto, una modificación de dicha tarifa puede alterar el precio final que enfrenta el consumidor, aunque la magnitud del cambio dependerá de la respuesta de los productores y comercializadores.
+
+En Ecuador, la aplicación del IVA se encuentra regulada principalmente por la Ley de Régimen Tributario Interno y sus disposiciones reglamentarias. La identificación de los productos afectados requiere examinar las tarifas vigentes, las operaciones gravadas con tarifa cero y aquellas que no son objeto del impuesto.
+
+## 4.2. Incidencia económica de los impuestos indirectos
+
+La incidencia económica de un impuesto se refiere a la distribución efectiva de su carga entre los agentes que participan en el mercado. Aunque la obligación legal de recaudar y declarar el IVA corresponde a los sujetos pasivos establecidos en la normativa, la carga económica puede distribuirse entre consumidores y productores.
+
+La proporción que asume cada agente depende de las condiciones de oferta y demanda. Cuando los consumidores presentan una demanda relativamente inelástica, tienen menores posibilidades de reducir su consumo ante un aumento de precios, lo que puede facilitar el traslado del impuesto hacia el precio final.
+
+Por el contrario, cuando la demanda es más elástica, los consumidores pueden modificar sus decisiones de compra ante incrementos de precios. En estas condiciones, las empresas podrían absorber una parte del impuesto mediante una reducción de sus márgenes comerciales.
+
+Por consiguiente, el incremento de la tarifa del IVA no implica necesariamente que todos los productos experimenten el mismo aumento porcentual en sus precios.
+
+## 4.3. Traslado tributario o tax pass-through
+
+El traslado tributario representa la proporción de una modificación impositiva que se refleja en los precios pagados por los consumidores. Un traslado completo ocurre cuando el cambio del impuesto se incorpora íntegramente al precio final, mientras que un traslado parcial implica que una parte de la carga es absorbida por las empresas.
+
+Para un bien sujeto a una tarifa que cambia de una tasa inicial a una tasa final, el efecto teórico sobre el precio final, manteniendo constante el precio antes de impuestos, puede expresarse mediante:
+
+\[ \Delta P = \frac{1+t_1}{1+t_0}-1 \]
+
+Donde:
+
+- (t_0): tarifa inicial del impuesto.
+- (t_1): tarifa final del impuesto.
+- (\Delta P): variación porcentual teórica del precio final bajo traslado completo.
+
+Esta expresión constituye un punto de referencia teórico y no una estimación empírica del traslado efectivo. Para calcular el porcentaje de traslado observado se requiere una estimación del cambio de precios atribuible a la modificación tributaria y una definición consistente de la variación impositiva relevante.
+
+## 4.4. Elasticidad de la oferta y la demanda
+
+Las elasticidades de oferta y demanda permiten explicar cómo reaccionan productores y consumidores ante modificaciones en los precios.
+
+La elasticidad-precio de la demanda mide la variación porcentual de la cantidad demandada ante un cambio porcentual del precio. Cuando la demanda es relativamente inelástica, los consumidores modifican poco sus cantidades adquiridas, lo que puede facilitar que las empresas trasladen una mayor proporción del impuesto.
+
+Por su parte, la elasticidad de la oferta refleja la capacidad de los productores para ajustar las cantidades ofrecidas ante cambios en los precios. La interacción de ambas elasticidades influye en la distribución de la carga económica del impuesto.
+
+En consecuencia, las diferencias entre productos y mercados deben considerarse al analizar el traslado tributario.
+
+## 4.5. Competencia y formación de precios
+
+La estructura de mercado constituye otro elemento relevante para comprender la incidencia del IVA. En mercados con mayor competencia, las empresas pueden enfrentar restricciones para incrementar sus precios sin perder participación de mercado.
+
+En mercados con menor competencia, las empresas pueden disponer de mayor capacidad para modificar sus precios y márgenes comerciales. Sin embargo, el grado de traslado no depende exclusivamente de la concentración del mercado, sino también de las características de la demanda, los costos y las estrategias comerciales.
+
+Por ello, la respuesta de los precios ante una modificación tributaria puede ser heterogénea entre productos y sectores económicos.
+
+## 4.6. Diferencias en diferencias como estrategia de evaluación
+
+El método de diferencias en diferencias permite evaluar cambios en una variable de resultado entre dos grupos y dos períodos. Su aplicación consiste en comparar la variación observada en el grupo expuesto a una intervención con la variación experimentada por un grupo de comparación que no recibió directamente dicha intervención.
+
+En esta investigación, la variable de resultado corresponde al precio o índice de precios del producto. El grupo tratado estará integrado por productos cuya tarifa efectiva de IVA aumentó como consecuencia de la reforma, mientras que el grupo de comparación deberá estar conformado por productos que no experimentaron directamente dicho cambio y que presenten características suficientemente comparables.
+
+El supuesto fundamental de esta estrategia es el de tendencias paralelas. Este establece que, en ausencia de la reforma, los precios de ambos grupos habrían seguido trayectorias similares.
+
+La ausencia de modificación tributaria en el grupo de comparación no garantiza por sí misma el cumplimiento de este supuesto. Por tanto, será necesario examinar la evolución de los precios durante el período anterior a la intervención y evaluar posibles diferencias sistemáticas entre los grupos.
+
+## 4.7. Efectos fijos por producto y período
+
+Los efectos fijos por producto permiten controlar características propias de cada artículo que permanecen constantes durante el período analizado, como determinadas particularidades de su composición o calidad.
+
+Los efectos fijos por mes permiten controlar factores comunes que afectan a los productos en un mismo período, como variaciones generales de precios y acontecimientos macroeconómicos compartidos.
+
+La inclusión de estos efectos permite mejorar la comparación entre productos y períodos, aunque no elimina automáticamente los sesgos provocados por factores que afectan de manera diferente a los grupos de tratamiento y comparación.
+
+Por esta razón, la especificación econométrica debe complementarse con pruebas de tendencias previas, análisis de sensibilidad y una evaluación de las intervenciones simultáneas.
+
+## 4.8. Relación teórica con la investigación
+
+Los fundamentos expuestos permiten establecer que una modificación de la tarifa del IVA puede generar cambios en los precios al consumidor, pero la magnitud de su traslado depende de las características de los productos, las condiciones competitivas y las elasticidades de mercado.
+
+En este sentido, el análisis empírico debe identificar correctamente los productos afectados por la reforma y establecer un grupo de comparación justificable. La metodología de diferencias en diferencias constituye una alternativa para estudiar el efecto diferencial de la modificación tributaria, siempre que se cumplan sus condiciones de identificación.
+
+La evidencia obtenida permitirá determinar si existen diferencias estadísticamente identificables en la evolución de los precios y si estas pueden interpretarse causalmente bajo los supuestos del diseño.

@@ -1,23 +1,42 @@
+
 project:
   type: book
+  output-dir: _book
 
 book:
-  title: "proyecto va"
-  author: "Leonardo Guiñaguazo, Anthony Calva y Jose Vicente Ordoñez"
-  date: "10/23/2026"
+  title: "Incidencia del aumento del IVA sobre los precios al consumidor en Ecuador"
+  author:
+    - Leonardo Guiñaguazo
+    - Anthony Calva
+    - Jose Vicente Ordoñez
+  date: "2026"
   chapters:
     - index.qmd
-    -
+    - "Capitulos de libro/introduccion.qmd"
+    - "Capitulos de libro/revision_literatura.qmd"
+    - "Capitulos de libro/objetivos.qmd"
+    - "Capitulos de libro/marco_teorico.qmd"
+    - "Capitulos de libro/metodologia.qmd"
+    - "Capitulos de libro/resultados.qmd"
+    - "Capitulos de libro/discusion.qmd"
+    - "Capitulos de libro/conclusiones.qmd"
+    - references.qmd
 
 bibliography: references.bib
+csl: apa.csl
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
-  pdf:
-    documentclass: scrreprt
+    theme: cosmo
+    toc: true
+    number-sections: true
+    lang: es
+  docx:
+    toc: true
+    number-sections: true
+    lang: es
+
+lang: es
 
 editor: visual
 
