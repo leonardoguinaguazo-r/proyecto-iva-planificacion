@@ -1,0 +1,53 @@
+---
+title: "Revisión de literatura"
+---
+
+# 2. Revisión de literatura
+
+## 2.1. Fundamentos de la incidencia del IVA
+
+La incidencia económica del Impuesto al Valor Agregado constituye un tema relevante dentro de la economía pública, debido a que permite analizar cómo se distribuye la carga de un impuesto indirecto entre consumidores y productores. Aunque el IVA se recauda en las distintas etapas de comercialización, su incidencia económica depende de la capacidad de las empresas para trasladar el impuesto a los precios finales y de la respuesta de los consumidores ante las variaciones de precios.
+
+La literatura especializada señala que el traslado tributario no es necesariamente completo ni uniforme. Las condiciones de competencia, las elasticidades de oferta y demanda y las características de los bienes y servicios pueden generar diferencias importantes en la respuesta de los precios ante una modificación de la tarifa.
+
+## 2.2. Evidencia empírica internacional
+
+Benedek et al. (2020), en su investigación sobre el traslado de diferentes modificaciones del IVA, utilizaron información mensual de precios y tarifas tributarias para grupos de productos de 17 países de la zona euro durante el período 1999-2013. Sus resultados muestran que el traslado depende del tipo de modificación tributaria. En particular, los cambios de la tarifa general presentan un comportamiento diferente al observado en las tarifas reducidas y en las reclasificaciones de productos. Este estudio demuestra la importancia de distinguir entre las distintas modalidades de reforma tributaria.
+
+Por su parte, Kosonen (2015) analizó la reducción del IVA aplicada a los servicios de peluquería en Finlandia. Mediante una estrategia de experimento natural y un grupo de comparación que no experimentó el cambio tributario, encontró que la reducción de precios fue aproximadamente la mitad de la que habría correspondido a un traslado completo del impuesto. Asimismo, identificó diferencias en los resultados según el tamaño de los establecimientos. Este antecedente evidencia que el traslado tributario puede ser parcial, especialmente en determinados mercados de servicios.
+
+Benzarti et al. (2020) estudiaron la respuesta de los precios ante incrementos y reducciones del IVA. Los autores encontraron que los precios reaccionaban con mayor intensidad ante los aumentos tributarios que ante las reducciones equivalentes. También identificaron diferencias en los márgenes empresariales y persistencia de las respuestas de precios. Estos resultados muestran que la dirección del cambio tributario constituye un aspecto relevante para analizar su incidencia.
+
+Más recientemente, Baquero-Pérez et al. (2025) examinaron las reducciones temporales del IVA sobre alimentos en España durante 2023 y 2024 mediante métodos de diferencias en diferencias. Los autores encontraron un traslado parcial cercano al 90 % y observaron que el efecto comenzó a disiparse aproximadamente tres meses después de la implementación de la medida. Este trabajo destaca la importancia de considerar la evolución temporal de los efectos tributarios.
+
+En conjunto, los estudios internacionales muestran que el traslado del IVA puede presentar diferencias según el tipo de reforma, el sector económico y el período de análisis. Por tanto, los resultados obtenidos en otros países constituyen antecedentes metodológicos y teóricos, pero no permiten anticipar directamente la magnitud del efecto que pudo producirse en Ecuador.
+
+## 2.3. Antecedentes de la modificación tributaria en Ecuador
+
+En Ecuador, el IVA representa uno de los principales instrumentos de recaudación fiscal. Su aplicación se encuentra regulada por la Ley de Régimen Tributario Interno y las disposiciones complementarias que establecen las tarifas aplicables a los bienes y servicios.
+
+En 2024 se produjo una modificación de la tarifa general del impuesto. El Decreto Ejecutivo N.º 198, expedido el 15 de marzo de 2024 y publicado en el Registro Oficial, estableció la tarifa del 15 % a partir del 1 de abril de ese año. La disposición se enmarca en los cambios normativos introducidos para atender las necesidades fiscales del Estado.
+
+La identificación del efecto de esta modificación requiere considerar la normativa vigente antes y después de su aplicación. En particular, es necesario diferenciar los bienes sujetos a la tarifa general de aquellos que mantienen tarifa cero, poseen tarifas diferenciadas o no son objeto del impuesto.
+
+Asimismo, el comportamiento de los precios durante 2024 estuvo condicionado por otros factores económicos. Por consiguiente, no es adecuado atribuir automáticamente las variaciones observadas en el Índice de Precios al Consumidor al incremento del IVA. La evolución de los costos de producción, transporte, energía y abastecimiento puede influir simultáneamente sobre los precios de los bienes y servicios.
+
+## 2.4. Evidencia académica sobre la reforma tributaria ecuatoriana
+
+La búsqueda de antecedentes nacionales permite identificar investigaciones que han abordado diferentes consecuencias económicas de la modificación del IVA.
+
+Santacruz Suasnavas (2026) desarrolló una investigación sobre el efecto del incremento del IVA en las ventas declaradas en Ecuador, utilizando información administrativa del Servicio de Rentas Internas y una estrategia de diferencias en diferencias complementada con un estudio de eventos. Este antecedente resulta relevante porque examina la reforma mediante información mensual y considera la posibilidad de respuestas anticipatorias. Sin embargo, su variable de resultado corresponde a las ventas declaradas por actividad económica, por lo que no equivale a una estimación del traslado del impuesto hacia los precios al consumidor.
+
+También se identifican trabajos académicos nacionales que estudian las consecuencias del incremento tributario sobre la desigualdad, la recaudación y el consumo interno. Estas investigaciones contribuyen a comprender las distintas dimensiones económicas de la reforma, aunque sus objetivos y variables de análisis no coinciden necesariamente con la medición del efecto sobre los precios individuales de los productos.
+
+En consecuencia, los antecedentes nacionales deben considerarse complementarios y no sustituir el análisis específico de la evolución de los precios al consumidor.
+
+## 2.5. Vacío de investigación y contribución del estudio
+
+La revisión de literatura evidencia que existe una amplia discusión internacional sobre el traslado del IVA hacia los precios, así como investigaciones nacionales relacionadas con las consecuencias fiscales y económicas de la modificación tributaria ecuatoriana.
+
+No obstante, la evidencia localizada hasta el momento presenta diferencias en las variables de resultado, las unidades de observación y las estrategias metodológicas utilizadas. En particular, los estudios sobre ventas declaradas, recaudación y desigualdad no permiten establecer directamente qué proporción de la modificación tributaria se reflejó en los precios pagados por los consumidores.
+
+En este contexto, la presente investigación propone examinar la evolución mensual de los precios al consumidor mediante información desagregada del IPC del INEC durante 2023-2025. Su contribución consiste en evaluar si los productos cuyo tratamiento tributario cambió presentaron una evolución diferencial de precios frente a productos comparables que no experimentaron directamente la modificación.
+
+Para ello, se plantea una estrategia de diferencias en diferencias cuya validez dependerá de la correcta clasificación tributaria, la comparabilidad de los grupos y el cumplimiento del supuesto de tendencias paralelas. Si la información disponible no permite sostener estos requisitos, la investigación limitará sus conclusiones a los resultados descriptivos o asociativos que puedan respaldarse empíricamente.

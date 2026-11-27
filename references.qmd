@@ -1,4 +1,5 @@
-# References {.unnumbered}
+---
+title: "Referencias bibliográficas"
+---
 
-::: {#refs}
-:::
+# Referencias bibliográficas {.unnumbered}
