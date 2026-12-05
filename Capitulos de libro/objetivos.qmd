@@ -10,16 +10,4 @@ Analizar la incidencia de la modificación de la tarifa general del Impuesto al 
 
 ## 3.2. Objetivos específicos
 
-1.  Identificar y documentar las fuentes oficiales de información del Índice de Precios al Consumidor del Instituto Nacional de Estadística y Censos (INEC), considerando su cobertura, periodicidad, nivel de desagregación y metodología de cálculo.
-
-2.  Construir una base de datos mensual que permita identificar la evolución de los precios de los productos y, cuando la disponibilidad de información lo permita, diferenciar su comportamiento por ciudad.
-
-3.  Identificar y clasificar los productos de acuerdo con su tratamiento tributario, considerando la normativa ecuatoriana vigente antes y después de la modificación de la tarifa general del IVA.
-
-4.  Definir los grupos de tratamiento y comparación mediante criterios tributarios y económicos, evaluando su comparabilidad y las posibles diferencias en sus tendencias de precios antes de la reforma.
-
-5.  Examinar la evolución de los precios antes y después de la modificación tributaria, considerando posibles cambios anticipatorios, estacionalidad y otros factores económicos que puedan influir en los resultados.
-
-6.  Estimar un modelo econométrico de diferencias en diferencias, cuando los datos y los supuestos de identificación lo permitan, para evaluar el efecto diferencial asociado a la modificación de la tarifa del IVA.
-
-7.  Evaluar la robustez de los resultados mediante especificaciones alternativas, análisis dinámicos y pruebas de sensibilidad, con el propósito de determinar el alcance y las limitaciones de la evidencia obtenida.
+Estimar el efecto del incremento de la tarifa general del IVA sobre los precios al consumidor mediante la construcción de un panel de datos mensual por producto y ciudad, aplicando el método de diferencias en diferencias para comparar la evolución de los precios de los productos afectados con aquellos que no experimentaron modificaciones en su tratamiento tributario.

@@ -1,0 +1,27 @@
+
+\begingroup
+\centering
+\begin{tabular}{lc}
+   \tabularnewline \midrule \midrule
+   Dependent Variable: & log\_indice\\   
+   Model:              & (1)\\  
+   \midrule
+   \emph{Variables}\\
+   interaccion\_did    & -0.0274$^{***}$\\   
+                       & (0.0079)\\   
+   \midrule
+   \emph{Fixed-effects}\\
+   producto\_ciudad    & Yes\\  
+   ciudad\_mes         & Yes\\  
+   \midrule
+   \emph{Fit statistics}\\
+   Observations        & 91,179\\  
+   R$^2$               & 0.95024\\  
+   Within R$^2$        & 0.00641\\  
+   \midrule \midrule
+   \multicolumn{2}{l}{\emph{Clustered (codigo\_ccif) standard-errors in parentheses}}\\
+   \multicolumn{2}{l}{\emph{Signif. Codes: ***: 0.01, **: 0.05, *: 0.1}}\\
+\end{tabular}
+\par\endgroup
+
+
